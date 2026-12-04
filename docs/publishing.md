@@ -9,7 +9,7 @@ itself, so the first release takes these steps.
 1. Sign in at [bubble.io](https://bubble.io) (a free account works) and open
    [Plugins → New plugin](https://bubble.io/home?tab=plugins). Name it **Hibira Live Chat**.
 2. **General** tab: copy the name, description, categories (Productivity, Social network, Technical) and instructions from
-   `meta_data.json`. Link: `https://chat.hibira.io`. Icon: `docs/icon.png` (512×512).
+   `meta_data.json`. Link: `https://hibira.io/live-chat`. Icon: `docs/icon.png` (512×512).
 3. **Settings / Versions** tab: license **Open source (MIT)**, price **Free**. Publish version `1.0.0`
    ("Initial listing").
 
