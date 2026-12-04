@@ -69,7 +69,7 @@ test('the header loads the chat once with the element options', () => {
   assert.equal(chat.load({ workspace: 'ws_other' }), '');
   assert.equal(pg.added.length, 1);
   const s = pg.added[0];
-  assert.equal(s.src, 'https://chat.hibira.io/w/v1.js');
+  assert.equal(s.src, 'https://api.hibira.io/live-chat/w/v1.js');
   assert.equal(s.async, true);
   assert.deepEqual({ ...s.attrs }, { 'data-workspace': 'ws_abc', 'data-color': '#e5484d', 'data-lang': 'zh-TW', 'data-launcher': 'none' });
   assert.deepEqual({ ...chat.attributes({ workspace: 'ws_a', color: 'red;x', language: '<b>', show_button: true }) }, { 'data-workspace': 'ws_a' });
